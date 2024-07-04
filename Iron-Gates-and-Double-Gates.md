@@ -19,7 +19,7 @@ They can also be crafted by uncrafting double gates of the same colour.
 
 ## Double Gates
 
-Double gates are 2 blocks wide and come in all 16 dye colours and all wood variants. 
+Double gates are 2 blocks wide and come in all 16 dye colours for iron and all wood variants. 
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/302fd97e-e5cc-4ef2-8500-e34d3b60427d" width="500">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/4b42f46c-37e4-487f-93d5-3121b80c158f" width="500">
