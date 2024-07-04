@@ -1,4 +1,6 @@
-Poles come in all 16 dye colours and all wood variants. They can be used for jumps and ground poles
+Poles come in all 16 dye colours and all wood variants. They can be used for jumps and ground poles.
+
+They have a (configurable) chance to be broken when hit by a ridden entity so long as they are not ground poles. They also emit a redstone signal when they are hit by a ridden entity (which could, for example, be used to start/stop a timer with a ground pole as the start/finish line).
 
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/0fd1420b-a08d-469b-9946-d17fc50e1c5a" width="300">
@@ -29,10 +31,4 @@ Poles can also be shifted up and down by right-clicking them with an empty hand 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/d6ffcf34-fc7e-4cf7-8cca-99e4577f61c8" width="600"><br>
 
 Sneaking while placing a pole will place it in the lowest position.
-
-
-## Interactions
-
-* Poles have a (configurable) chance to be broken when hit by a ridden entity.
-* Poles emit a redstone signal when they are hit by a ridden entity.
 
