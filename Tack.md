@@ -1,5 +1,6 @@
-All tack is worn in the armor slot and can be dyed any colour (like normal leather armor). Note that the images shown here are what the tack looks like with the Dyed mod; some tack may appear different without the Dyed mod installed. Additionally, keep in mind that tack crafted from other tack will not keep the existing dye colour and so will need to be dyed again/afterwards instead.
+All tack is worn in the armor slot and can be dyed any colour (like normal leather armor). Just keep in mind that tack crafted from other tack will not keep the existing dye colour and so will need to be dyed again/afterwards instead.
 
+Note that the images shown here are what the tack looks like with the Dyed mod; some tack may appear different without the Dyed mod installed.
 
 ## Rosette
 
