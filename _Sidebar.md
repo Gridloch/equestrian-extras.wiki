@@ -6,7 +6,7 @@
     * [Dressage Letters](https://github.com/Gridloch/equestrian-extras/wiki/Dressage-Letters)
     * <details><summary>Jump Parts</summary>
 
-        * [Standards](https://github.com/Gridloch/equestrian-extras/wiki/Standards)
+        * [Jump Standards](https://github.com/Gridloch/equestrian-extras/wiki/Jump-Standards)
         * [Poles](https://github.com/Gridloch/equestrian-extras/wiki/Poles)
         * [Fillers](https://github.com/Gridloch/equestrian-extras/wiki/Fillers)
         * [Flags](https://github.com/Gridloch/equestrian-extras/wiki/Flags)
