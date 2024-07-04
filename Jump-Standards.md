@@ -1,4 +1,4 @@
-Jump standards have four variants (vertical rail, horizontal rail, plain panel and patterened panel) and come in all 16 dye colours. They extend upwards and can be used to design a variety of different jumps.
+Jump standards have four variants (vertical rail, horizontal rail, plain panel and patterened panel) and come in all 16 dye colours. They extend upwards and can be used to create a variety of different jumps.
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/22653474-3fbf-4057-9a0f-673046efce75" width="300">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/9d0a2eef-54f7-4f86-89ef-85fcc9259ac7" width="300">
