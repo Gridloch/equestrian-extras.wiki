@@ -8,11 +8,15 @@ Poles come in all 16 dye colours and all wood variants.
 
 ## Recipes
 
-_Note that the dye colour or log type can be swapped to get the different colours or wood types_
+The base recipes are as follows. Note that the dye colour or log type can be swapped to get the different colours or wood types.
 
-<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/6c3a0837-a616-48d1-aa45-adde7d666eb3" width="200">
+<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/0fd0183d-65e4-4318-8f53-935e5ef24b44" width="200">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/f024d26a-964f-4eda-9319-db2c9786acef" width="200">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/d38c912e-dc45-465d-8841-86f7b19adaa9" width="200">
+
+Coloured poles can also be dyed again after crafting (the poles can be any colour and the dye determines the output colour)
+
+<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/ca59fdff-3fbd-40c1-ac0f-d3bf2de9605b" width="200">
 
 
 ## Placement
