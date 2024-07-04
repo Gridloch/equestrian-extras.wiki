@@ -21,6 +21,6 @@
     * Straw Bedding
     * Thatch
     * White Fences and Gates
-    * Double and Metal Gates
+    * Double Gates and Iron Gates
 
 * Altered Horse Breeding
