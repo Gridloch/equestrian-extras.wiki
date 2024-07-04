@@ -1,7 +1,7 @@
 Jump fillers have two variants (ladder gate and panel gate) and come in all 16 dye colours. They are placed like slabs and can extend upwards to design a variety of different jumps.
 
-<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/621c2eeb-00dd-49b3-8622-469ea8e7036d" width="600">
-<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/3404a08e-1c7d-4e78-a560-500a22a4e538" width="600">
+<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/621c2eeb-00dd-49b3-8622-469ea8e7036d" width="300">
+<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/3404a08e-1c7d-4e78-a560-500a22a4e538" width="300">
 
 ## Recipes
 
