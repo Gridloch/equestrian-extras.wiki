@@ -1,4 +1,3 @@
-# Poles
 Poles come in all 16 dye colours and all wood variants. They can be used for jumps and ground poles
 
 
