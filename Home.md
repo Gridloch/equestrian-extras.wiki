@@ -1,1 +1,1 @@
-Welcome to the equestrian-extras wiki!
+Welcome to the Equestrian Extras wiki!
