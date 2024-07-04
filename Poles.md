@@ -1,5 +1,5 @@
 # Poles
-Poles come in all 16 dye colours and all wood variants.
+Poles come in all 16 dye colours and all wood variants. They can be used for jumps and ground poles
 
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/0fd1420b-a08d-469b-9946-d17fc50e1c5a" width="300">
