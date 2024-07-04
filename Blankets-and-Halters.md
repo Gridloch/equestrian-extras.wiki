@@ -1,6 +1,6 @@
 All blankets and halters are worn in the armor slot and can be dyed any colour (like normal leather armor).
 
-Note that the images shown here are what the blankets and halters look like with the Dyed mod; some blankets may appear different without the Dyed mod installed.
+Note that the images shown here are what the blankets and halters look like with the Dyed mod; some items may appear different without the Dyed mod installed.
 
 ## Halter
 
