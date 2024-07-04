@@ -1,5 +1,3 @@
-# Dressage Letters
-
 Dressage letters can be used for creating dressage arenas. They are designed to show the letters clearly in both block and item form.
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/df96c250-5f9b-447e-a277-a6cac4c00b98" width="600">
