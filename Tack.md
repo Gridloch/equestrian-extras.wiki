@@ -22,11 +22,16 @@ Note that the images shown here are what the tack looks like with the Dyed mod; 
 
 ## Western Tack
 
-![image]()
-![Screenshot (672)]()
-
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/335eb25d-13df-4e7e-b0f0-c632aae65b57" width="300">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/ef579434-2544-4d0c-8bcb-8f3d221a279e" width="200">
+
+
+## Harness
+
+The harness was added in the 1.18 version of the mod since [NiftyCarts](https://modrinth.com/mod/niftycarts) was released for Fabric 1.18 and up.
+
+<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/7a913fd8-a882-4e7e-adf3-a8fa70485c23" width="300">
+<img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/b23adb0b-3ab6-44fd-9579-bae49bb9ed0b" width="200">
 
 
 ## Open Barding
