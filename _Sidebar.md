@@ -18,9 +18,9 @@
     * [Saddle Racks](https://github.com/Gridloch/equestrian-extras/wiki/Saddle-Racks)
     * [Doors](https://github.com/Gridloch/equestrian-extras/wiki/Doors)
     * [Stable Panels](https://github.com/Gridloch/equestrian-extras/wiki/Stable-Panels)
-    * [Straw Bedding](https://github.com/Gridloch/equestrian-extras/wiki/Straw-Bedding)
-    * [Thatch](https://github.com/Gridloch/equestrian-extras/wiki/Thatch)
-    * [White Fences and Gates](https://github.com/Gridloch/equestrian-extras/wiki/White-Fences-and-Gates)
+    * Straw Bedding<!--[Straw Bedding](https://github.com/Gridloch/equestrian-extras/wiki/Straw-Bedding)-->
+    * Thatch<!--[Thatch](https://github.com/Gridloch/equestrian-extras/wiki/Thatch)-->
+    * White Fences and Gates<!--[White Fences and Gates](https://github.com/Gridloch/equestrian-extras/wiki/White-Fences-and-Gates)-->
     * [Iron Gates and Double Gates](https://github.com/Gridloch/equestrian-extras/wiki/Iron-Gates-and-Double-Gates)
 
 * [Altered Horse Breeding](https://github.com/Gridloch/equestrian-extras/wiki/Altered-Horse-Breeding)
