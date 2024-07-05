@@ -46,7 +46,7 @@ The number colour will be based on the type of nugget used.
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/6079c0c0-a4d7-4235-a520-c9eaea50da7a" width="200">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/82f4f9e8-0158-40df-862d-22b5df3ebdda" width="200">
 
-The number on the tack will be based on where the nugget is placed relative to the sadle pad.
+The number on the tack will be based on where the nugget is placed relative to the saddle pad.
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/eb0e9469-88a4-471c-9409-6d8854d026b0" width="200">
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/2b0c5e74-2885-4b97-952d-532311416aba" width="200">
