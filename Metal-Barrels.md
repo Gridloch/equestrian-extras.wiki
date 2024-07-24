@@ -1,4 +1,4 @@
-Barrels come in all 16 dye colours and can be used for barrel racing. They are placed like slabs and have a (configurable) chance to be broken when hit by a ridden entity. The barrels shown here made of 3 blocks each:
+Barrels come in all 16 dye colours and can be used for barrel racing. They are placed like slabs and have a (configurable) chance to be broken when hit by a ridden entity. The barrels shown here made of 3 blocks (slabs) each:
 
 <img src="https://github.com/Gridloch/equestrian-extras/assets/125079472/ac05a77f-d610-47c8-b0a6-f9d2557fd681" width="600">
 
